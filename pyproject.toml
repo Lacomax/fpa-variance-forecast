@@ -1,0 +1,10 @@
+[project]
+name = "fpa-demo"
+version = "0.1.0"
+description = "Plan-vs-actual variance analysis, forecast and automated management report on synthetic data"
+requires-python = ">=3.11"
+license = "MIT"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
