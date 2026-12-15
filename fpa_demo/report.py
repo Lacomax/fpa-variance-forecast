@@ -60,8 +60,10 @@ def _commentary(total: pd.Series, drivers: pd.DataFrame, outlook: pd.Series,
         f"- **Full-year outlook** (actuals plus forecast): revenue {_m(outlook['outlook_rev'])} EUR, "
         f"{_vs_plan(outlook['rev_gap'])} ({_pct(outlook['rev_gap_pct'])}); "
         f"gross margin {_vs_plan(outlook['gm_gap'])}.",
-        f"- **Forecast quality**: Holt-Winters beats the seasonal naive baseline for {wins} of "
-        f"{len(products)} product lines in the backtest (see the last section).",
+        f"- **Forecast quality**: in the backtest Holt-Winters is more accurate than the seasonal "
+        f"naive baseline for {wins} of {len(products)} product lines; on total units the error is "
+        f"{backtest.loc['Total', 'holt_winters_mape']:.1%} against "
+        f"{backtest.loc['Total', 'seasonal_naive_mape']:.1%}, so the two are on par for this data.",
     ]
     return lines
 

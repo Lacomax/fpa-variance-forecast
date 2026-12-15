@@ -56,12 +56,13 @@ The forecast fits Holt-Winters exponential smoothing (damped additive trend,
 multiplicative yearly seasonality) to monthly units per product line and values
 them at the average unit price and cost of the last three closed months, so
 recent price pressure and cost surcharges carry into the outlook. A backtest on
-the last six closed months compares it with a seasonal naive baseline; the
-report shows both errors, including the line where the baseline wins.
+the last six closed months compares it with a seasonal naive baseline. On this
+data the two are on par (the baseline is slightly better on total units), and
+the report says so: a forecast method has to earn its complexity.
 
 ## Run it
 
-Python 3.11 or later.
+Python 3.11 or later (CI runs on 3.11 and 3.12).
 
 ```bash
 python -m venv .venv

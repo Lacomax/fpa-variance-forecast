@@ -125,7 +125,7 @@ def variance_heatmap(table: pd.DataFrame, title: str, path: Path) -> Path:
         spine.set_visible(False)
     for (r, c), v in np.ndenumerate(table.values):
         ax.text(c, r, f"{v:+.1%}", ha="center", va="center",
-                color="white" if abs(v) > limit * 0.6 else INK)
+                color="white" if abs(v) > limit * 0.85 else INK)
     ax.set_xticks(np.arange(-0.5, table.shape[1]), minor=True)
     ax.set_yticks(np.arange(-0.5, table.shape[0]), minor=True)
     ax.grid(which="minor", color="white", linewidth=2)

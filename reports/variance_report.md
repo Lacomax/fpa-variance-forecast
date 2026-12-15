@@ -13,7 +13,7 @@ Fictional bicycle components manufacturer. **All figures are synthetic** and gen
   - Brakes in DACH: price effect -72k
   - Brakes in Western Europe: price effect -55k
 - **Full-year outlook** (actuals plus forecast): revenue 26.09m EUR, 5k below plan (0.0%); gross margin 407k below plan.
-- **Forecast quality**: Holt-Winters beats the seasonal naive baseline for 3 of 4 product lines in the backtest (see the last section).
+- **Forecast quality**: in the backtest Holt-Winters is more accurate than the seasonal naive baseline for 3 of 4 product lines; on total units the error is 2.4% against 2.0%, so the two are on par for this data.
 
 ## Revenue and gross margin bridges
 
